@@ -1,0 +1,27 @@
+<html>
+    <head>
+    <script>
+        function func(){
+            var n=document.getElementById("num").value;
+            n=parseInt(n);
+            var temp=n;
+            var rev=0;
+            while(n!=0){
+                var digit=n%10;
+                rev=rev*10+digit;
+                n=Math.floor(n/10);
+                
+            }
+            if(temp==rev){
+                document.getElementById("abc").innerHTML="the given number is a palindrome"
+            }else{
+                document.getElementById("abc").innerHTML="the given number is not a palindrome"
+            }
+        }
+    </script>
+    <body>
+        Enter a number:<input type="text" id="num"/><br/><br/>
+        <button onclick="func()">Check</button>
+        <p id="abc"></p>    
+    </body>
+</html>

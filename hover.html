@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HoverEffects</title>
+    <style>
+        div{
+            height:200px;
+            width:300px;
+            background-image:url("images/image.jpg");
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+            /*transition: 6s;*/
+            animation-name: demo;
+            animation-duration: 15s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes demo{
+            1%{
+                background-image: url("images/audi.avif");
+                rotate: 30deg;
+            }
+            25%{
+                background-image: url("images/bus.jpg");
+                rotate:60deg;
+            }
+            75%{
+                background-image: url("images/carss.webp");
+                rotate:120deg;
+            }
+            100%{
+                background-image: url("images/air-india.jpeg");
+                rotate: 240deg;
+            }
+        }
+        div:hover{
+            scale: 2px;
+            width:600px;
+            height:600px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+
+    </div>
+    
+</body>
+</html>

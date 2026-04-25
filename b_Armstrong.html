@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <script>
+            function func(){
+                var n=document.getElementById(num).value;
+                n=parseInt(n);
+                var temp=n;
+                while(n!=0){
+                    var digit=n%10;
+                    val=value+Math.pow(dig,3)
+                    n=math.floor(n/10);
+                }
+                if(val==temp){
+                    document.getElementById("abc").innerHTML="this ia an armstrong number"
+                }else{
+                    document.getElementById("abc").innerHTML="this is not an armstrong number"
+                }
+            }
+            
+        </script>
+    </head>
+        <body>
+            Enter a number:<input type="text" id="num"/><br/><br/>
+            <button onclick="func()">Check</button>
+            <p id="abc"></p>
+        </body>
+</html>

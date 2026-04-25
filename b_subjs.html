@@ -1,0 +1,16 @@
+<html>
+    <script>
+        function func(){
+            var n1=document.getElementById("num1").value;
+            var n2=document.getElementById("num2").value;
+            var output=parseInt(n1)-parseInt(n2);
+            document.getElementById("abc").innerHTML="The addition of "+n1+" and "+n2+" is "+(output)
+        }
+    </script>
+    <body>
+        Enter a number:<input type="text" id="num1"/><br/><br/>
+        Enter another number:<input type="text" id="num2"/><br/>
+        <button onclick="func()">Sub</button>
+    </body>
+    <p id="abc"></p>
+</html>

@@ -1,0 +1,42 @@
+<html>
+    <script>
+        function func()
+        {
+            window.alert('Welcome to Javascript')
+        }
+        function func1(){
+            var name=prompt("Enter your name")
+            alert("Hai" +name+ "Welcome to Javascript")
+        }
+        function func2(){
+            var url=prompt("Enter url")
+            open(url)
+        }
+        /*function func3(){
+            var usr=document.getElementById("user").value;
+            var pss=document.getElementById("pass").value;
+        document.getElementById("abc").innerHTML=
+        "<font color='blue' size='22'>Username is "+usr+" and password is "+pss+"</font>";
+        }*/
+       function func3(){
+            var usr=document.getElementById("user").value;
+            var pss=document.getElementById("pass").value;
+            if((usr=="Admin")&&(pss=="123")){
+        document.getElementById("abc").innerHTML=
+        "<font color='blue' size='22'>Username is "+usr+" and password is "+pss+"</font>";
+        }else{
+            document.getElementById("abc").innerHTML=
+            "<font color='red' size='15'>Invalid Username and Password</font>";
+        }
+    }
+    </script>
+    <body>
+        Enter username:<input type="text" id="user"/><br/><br/>
+        Enter password:<input type="password" id="pass"/><br/><br/>
+        <button onclick="func()">Click me</button>
+        <button onclick="func1()">Submit</button>
+        <button onclick="func2()">Click for url</button>
+        <button onclick="func3()">Click to see</button>
+        <p id="abc"></p>
+    </body>
+</html>
