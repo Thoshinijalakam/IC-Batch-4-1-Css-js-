@@ -1,0 +1,18 @@
+<html>
+    <script>
+        var i=0;/*global var*/
+        function increment(){
+            document.getElementById("abc").innerHTML=++i;
+        }
+        function decrement(){
+            document.getElementById("abc").innerHTML=--i;
+        }
+    </script>
+    <body>
+        <div>
+            <p id="abc"></p>
+            <button id="bt1" onclick="increment()">+</button>
+            <button id="bt2" onclick="decrement()">-</button>
+        </div>
+    </body>
+</html>

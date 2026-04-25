@@ -1,0 +1,17 @@
+<html>/*simple object*/
+    <body>
+        <script>
+            var car=new Object();
+            car.wheels=4;
+            car.start=()=>{
+                console.log('used to Start a car')
+            }
+            car.stop=function(){
+                return('Used to stop a Car')
+            }
+            console.log('Car has'+car.wheels+'wheels')
+            car.start()
+            console.log(car.stop())
+        </script>
+    </body>
+</html>
